@@ -106,7 +106,7 @@ function App() {
             </a>
 
             <a
-              href="/Aruldevi-Resume.pdf"
+              href="/Aruldevi_Resume.pdf"
               download
               className="btn secondary"
             >
@@ -117,7 +117,7 @@ function App() {
 
         <div className="hero-card">
           <div className="profile-circle">
-            <img src="/profile.jpeg" alt="Aruldevi E" />
+            <img src="/arul.ph.png" alt="Aruldevi E" />
           </div>
 
           <h3>3rd Year CSE</h3>
@@ -289,7 +289,7 @@ function App() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/aruldevi-e-b04642370/"
+            href="https://www.linkedin.com/in/aruldevi-e-064209435"
             target="_blank"
             rel="noreferrer"
           >
