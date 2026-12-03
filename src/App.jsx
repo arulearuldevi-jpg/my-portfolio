@@ -114,11 +114,14 @@ function App() {
             </a>
           </div>
         </div>
-
-        <div className="hero-card">
-          <div className="profile-circle">
-            <img src="/arul.ph.png" alt="Aruldevi E" />
-          </div>
+         <div className="hero-card">
+  <div className="profile-circle">
+   
+   <img
+  src="/my-portfolio/arul.ph.png"
+  alt="Aruldevi E"
+/>
+  </div>
 
           <h3>3rd Year CSE</h3>
           <p>Dhaanish Ahmed Institute of Technology</p>
